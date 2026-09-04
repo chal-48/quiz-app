@@ -15,6 +15,10 @@
   justify-content: center;
   align-items: center;
 }
+
+.quiz {
+  justify-content: flex-start;
+}
 .menu button, .quiz button, .score button{
   width: 300px;
   height: 50px;
@@ -30,13 +34,18 @@ button:active{
 }
 
 .navigation {
-    margin-top: 20px;
+    width: 100%;
+    margin-top: auto;
+    padding: 0 20px 20px;
+    box-sizing: border-box;
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     gap: 10px;
 }
 
 .navigation button {
+    width: auto;
+    flex: 1;
     padding: 10px 20px;
     cursor: pointer;
 }
